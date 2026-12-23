@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: groww-trading-bot
+
+trading:
+  mode: PAPER
+  risk:
+    max-order-notional: 10000
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

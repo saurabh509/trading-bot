@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: groww-trading-bot
+  profiles:
+    active: paper
+server:
+  port: 8080
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+trading:
+  risk:
+    max-order-quantity: 10
+    max-order-value: 10000.00
